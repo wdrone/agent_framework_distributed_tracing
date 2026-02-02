@@ -18,6 +18,8 @@ pip install -r .\requirements.txt
 4. Start your OTLP collector (VSCode AI Toolit Extension default endpoint: http://localhost:4318).
 5. Run the MCP server.
 
+> Note: AI Toolkit uses OTLP/HTTP. Ensure `OTEL_EXPORTER_OTLP_PROTOCOL=http/protobuf` is set.
+
 ### Run
 
 Env vars are loaded from [.env](.env):
